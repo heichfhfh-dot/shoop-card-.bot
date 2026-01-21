@@ -1,0 +1,1 @@
+# shoop-card-.bot
